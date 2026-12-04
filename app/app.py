@@ -15,6 +15,14 @@ tasks = [
 ]
 next_id = 4
 
+tasks = [
+    {"id": 1, "title": "Build Flask Web Application", "done": True},
+    {"id": 2, "title": "Containerize with Docker", "done": True},
+    {"id": 3, "title": "Set up CI/CD & Kubernetes", "done": True},
+    {"id": 4, "title": "Monitor with Prometheus & Grafana", "done": True},
+]
+next_id = 5
+
 # Prometheus Metrics
 REQUEST_COUNT = Counter(
     "http_requests_total",
